@@ -1,0 +1,11 @@
+dontinline,*.*_all_jmhStub
+dontinline,*.*_avgt_jmhStub
+dontinline,*.*_sample_jmhStub
+dontinline,*.*_ss_jmhStub
+dontinline,*.*_thrpt_jmhStub
+inline,io/aklivity/zilla/runtime/binding/tcp/internal/bench/TcpServerBM$GroupState.init
+inline,io/aklivity/zilla/runtime/binding/tcp/internal/bench/TcpServerBM$GroupState.reset
+inline,io/aklivity/zilla/runtime/binding/tcp/internal/bench/TcpServerBM.reader
+inline,io/aklivity/zilla/runtime/binding/tcp/internal/bench/TcpServerBM.reinit
+inline,io/aklivity/zilla/runtime/binding/tcp/internal/bench/TcpServerBM.reset
+inline,io/aklivity/zilla/runtime/binding/tcp/internal/bench/TcpServerBM.writer

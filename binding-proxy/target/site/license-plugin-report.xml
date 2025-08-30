@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<licensePluginReport goal="CHECK" timestamp="1756478720496">
+    <module artifactId="binding-proxy" groupId="io.aklivity.zilla" version="develop-SNAPSHOT"/>
+    <files>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\proxy\config\ProxyAddressConfig.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\proxy\config\ProxyConditionConfig.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\proxy\config\ProxyInfoConfig.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\proxy\config\ProxyOptionsConfig.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\proxy\internal\ProxyBinding.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\proxy\internal\ProxyBindingContext.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\proxy\internal\ProxyBindingFactorySpi.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\proxy\internal\ProxyConfiguration.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\proxy\internal\config\ProxyAddressConfigAdapter.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\proxy\internal\config\ProxyBindingConfig.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\proxy\internal\config\ProxyConditionConfigAdapter.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\proxy\internal\config\ProxyConditionMatcher.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\proxy\internal\config\ProxyInfoConfigAdapter.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\proxy\internal\config\ProxyOptionsConfigAdapter.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\proxy\internal\config\ProxyRouteConfig.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\proxy\internal\config\ProxySecureInfoConfig.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\proxy\internal\config\ProxySecureInfoConfigAdapter.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\proxy\internal\stream\ProxyClientFactory.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\proxy\internal\stream\ProxyRouter.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\proxy\internal\stream\ProxyServerFactory.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\proxy\internal\stream\ProxyState.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\proxy\internal\stream\ProxyStreamFactory.java" result="PRESENT"/>
+        <file path="src\main\moditect\module-info.java" result="PRESENT"/>
+        <file path="src\main\zilla\internal.idl" result="PRESENT"/>
+        <file path="src\test\java\io\aklivity\zilla\runtime\binding\proxy\internal\config\ProxyConditionConfigAdapterTest.java" result="PRESENT"/>
+        <file path="src\test\java\io\aklivity\zilla\runtime\binding\proxy\internal\config\ProxyMatcherTest.java" result="PRESENT"/>
+        <file path="src\test\java\io\aklivity\zilla\runtime\binding\proxy\internal\config\ProxyOptionsConfigAdapterTest.java" result="PRESENT"/>
+        <file path="src\test\java\io\aklivity\zilla\runtime\binding\proxy\internal\streams\ProxyClientIT.java" result="PRESENT"/>
+        <file path="src\test\java\io\aklivity\zilla\runtime\binding\proxy\internal\streams\ProxyServerIT.java" result="PRESENT"/>
+    </files>
+</licensePluginReport>

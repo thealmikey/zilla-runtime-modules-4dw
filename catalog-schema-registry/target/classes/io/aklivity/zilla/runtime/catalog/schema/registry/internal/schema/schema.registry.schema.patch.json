@@ -1,0 +1,140 @@
+[
+    {
+        "op": "add",
+        "path": "/$defs/catalog/properties/type/enum/-",
+        "value": "schema-registry"
+    },
+    {
+        "op": "add",
+        "path": "/$defs/catalog/allOf/-",
+        "value":
+        {
+            "if":
+            {
+                "properties":
+                {
+                    "type":
+                    {
+                        "const": "schema-registry"
+                    }
+                }
+            },
+            "then":
+            {
+                "properties":
+                {
+                    "type":
+                    {
+                        "const": "schema-registry"
+                    },
+                    "vault": true,
+                    "options":
+                    {
+                        "$ref": "#/$defs/options/catalog/schema-registry"
+                    }
+                },
+                "additionalProperties": false
+            }
+        }
+    },
+    {
+        "op": "add",
+        "path": "/$defs/options/catalog/schema-registry",
+        "value":
+        {
+            "title": "Schema Registry",
+            "type": "object",
+            "properties":
+            {
+                "url":
+                {
+                    "type": "string",
+                    "pattern": "^https?://"
+                },
+                "context":
+                {
+                    "type": "string",
+                    "default": "default"
+                },
+                "max-age":
+                {
+                    "title": "Max Age",
+                    "type": "integer",
+                    "default": 300
+                },
+                "tls":
+                {
+                    "title": "TLS",
+                    "type": "object",
+                    "properties":
+                    {
+                        "keys":
+                        {
+                            "title": "Vault Keys",
+                            "type": "array",
+                            "items":
+                            {
+                                "type": "string"
+                            }
+                        },
+                        "trust":
+                        {
+                            "title": "Vault Certificates",
+                            "type": "array",
+                            "items":
+                            {
+                                "type": "string"
+                            }
+                        },
+                        "trustcacerts":
+                        {
+                            "title": "Trust CA Certificates",
+                            "type": "boolean"
+                        }
+                    },
+                    "additionalProperties": false
+                },
+                "credentials":
+                {
+                    "title": "Credentials",
+                    "type": "object",
+                    "properties":
+                    {
+                        "headers":
+                        {
+                            "title": "Headers",
+                            "type": "object",
+                            "properties":
+                            {
+                                "authorization":
+                                {
+                                    "type": "string"
+                                }
+                            },
+                            "additionalProperties": false
+                        }
+                    },
+                    "additionalProperties": false
+                }
+            },
+            "additionalProperties": false,
+            "if":
+            {
+                "properties":
+                {
+                    "url":
+                    {
+                        "pattern": "^http:\/\/"
+                    }
+                }
+            },
+            "then":
+            {
+                "properties":
+                {
+                    "tls": false
+                }
+            }
+        }
+    }
+]

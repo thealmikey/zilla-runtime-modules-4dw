@@ -1,0 +1,5 @@
+io\aklivity\zilla\runtime\catalog\schema\registry\internal\config\SchemaRegistryOptionsConfigAdapterTest.class
+io\aklivity\zilla\runtime\catalog\schema\registry\internal\SchemaRegistryCatalogHandlerTest.class
+io\aklivity\zilla\runtime\catalog\schema\registry\internal\SchemaRegistryIT.class
+io\aklivity\zilla\runtime\catalog\schema\registry\internal\serializer\RegisterSchemaRequestTest.class
+io\aklivity\zilla\runtime\catalog\schema\registry\internal\SchemaRegistryCatalogFactoryTest.class

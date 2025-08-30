@@ -1,0 +1,9 @@
+dontinline,*.*_all_jmhStub
+dontinline,*.*_avgt_jmhStub
+dontinline,*.*_sample_jmhStub
+dontinline,*.*_ss_jmhStub
+dontinline,*.*_thrpt_jmhStub
+inline,io/aklivity/zilla/runtime/binding/tls/internal/bench/TlsHandshakeBM.destroy
+inline,io/aklivity/zilla/runtime/binding/tls/internal/bench/TlsHandshakeBM.handshake
+inline,io/aklivity/zilla/runtime/binding/tls/internal/bench/TlsHandshakeBM.init
+inline,io/aklivity/zilla/runtime/binding/tls/internal/bench/TlsHandshakeBM.reset

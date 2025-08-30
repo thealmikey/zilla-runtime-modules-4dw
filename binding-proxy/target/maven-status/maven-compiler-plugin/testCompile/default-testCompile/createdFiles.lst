@@ -1,0 +1,5 @@
+io\aklivity\zilla\runtime\binding\proxy\internal\config\ProxyMatcherTest.class
+io\aklivity\zilla\runtime\binding\proxy\internal\config\ProxyConditionConfigAdapterTest.class
+io\aklivity\zilla\runtime\binding\proxy\internal\config\ProxyOptionsConfigAdapterTest.class
+io\aklivity\zilla\runtime\binding\proxy\internal\streams\ProxyClientIT.class
+io\aklivity\zilla\runtime\binding\proxy\internal\streams\ProxyServerIT.class

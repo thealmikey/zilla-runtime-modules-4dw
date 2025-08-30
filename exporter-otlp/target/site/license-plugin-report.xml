@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<licensePluginReport goal="CHECK" timestamp="1756478755361">
+    <module artifactId="exporter-otlp" groupId="io.aklivity.zilla" version="develop-SNAPSHOT"/>
+    <files>
+        <file path="src\main\java\io\aklivity\zilla\runtime\exporter\otlp\config\OtlpEndpointConfig.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\exporter\otlp\config\OtlpOptionsConfig.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\exporter\otlp\config\OtlpOverridesConfig.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\exporter\otlp\internal\OltpConfiguration.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\exporter\otlp\internal\OltpExporterHandler.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\exporter\otlp\internal\OtlpExporter.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\exporter\otlp\internal\OtlpExporterContext.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\exporter\otlp\internal\OtlpExporterFactorySpi.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\exporter\otlp\internal\config\OtlpEndpointAdapter.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\exporter\otlp\internal\config\OtlpExporterConfig.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\exporter\otlp\internal\config\OtlpOptionsConfigAdapter.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\exporter\otlp\internal\config\OtlpOverridesAdapter.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\exporter\otlp\internal\config\OtlpSignalsAdapter.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\exporter\otlp\internal\serializer\EventReader.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\exporter\otlp\internal\serializer\OtlpLogsSerializer.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\exporter\otlp\internal\serializer\OtlpMetricsSerializer.java" result="PRESENT"/>
+        <file path="src\main\moditect\module-info.java" result="PRESENT"/>
+        <file path="src\test\java\io\aklivity\zilla\runtime\exporter\otlp\internal\EventIT.java" result="PRESENT"/>
+        <file path="src\test\java\io\aklivity\zilla\runtime\exporter\otlp\internal\MetricsIT.java" result="PRESENT"/>
+        <file path="src\test\java\io\aklivity\zilla\runtime\exporter\otlp\internal\OtlpExporterFactoryTest.java" result="PRESENT"/>
+        <file path="src\test\java\io\aklivity\zilla\runtime\exporter\otlp\internal\config\OltpOptionsConfigAdapterTest.java" result="PRESENT"/>
+        <file path="src\test\java\io\aklivity\zilla\runtime\exporter\otlp\internal\config\OtlpExporterConfigTest.java" result="PRESENT"/>
+        <file path="src\test\java\io\aklivity\zilla\runtime\exporter\otlp\internal\config\SchemaTest.java" result="PRESENT"/>
+    </files>
+</licensePluginReport>

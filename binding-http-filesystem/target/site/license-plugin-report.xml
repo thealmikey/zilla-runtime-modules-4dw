@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<licensePluginReport goal="CHECK" timestamp="1756478672694">
+    <module artifactId="binding-http-filesystem" groupId="io.aklivity.zilla" version="develop-SNAPSHOT"/>
+    <files>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\http\filesystem\config\HttpFileSystemConditionConfig.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\http\filesystem\config\HttpFileSystemConditionConfigBuilder.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\http\filesystem\internal\HttpFileSystemBinding.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\http\filesystem\internal\HttpFileSystemBindingContext.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\http\filesystem\internal\HttpFileSystemBindingFactorySpi.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\http\filesystem\internal\HttpFileSystemConfiguration.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\http\filesystem\internal\config\HttpFileSystemBindingConfig.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\http\filesystem\internal\config\HttpFileSystemConditionConfigAdapter.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\http\filesystem\internal\config\HttpFileSystemConditionMatcher.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\http\filesystem\internal\config\HttpFileSystemRouteConfig.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\http\filesystem\internal\config\HttpFileSystemWithConfig.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\http\filesystem\internal\config\HttpFileSystemWithConfigAdapter.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\http\filesystem\internal\config\HttpFileSystemWithConfigBuilder.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\http\filesystem\internal\config\HttpFileSystemWithResolver.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\http\filesystem\internal\config\HttpFileSystemWithResult.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\http\filesystem\internal\stream\HttpFileSystemProxyFactory.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\http\filesystem\internal\stream\HttpFileSystemState.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\http\filesystem\internal\stream\HttpFileSystemStreamFactory.java" result="PRESENT"/>
+        <file path="src\main\moditect\module-info.java" result="PRESENT"/>
+        <file path="src\test\java\io\aklivity\zilla\runtime\binding\http\filesystem\internal\config\HttpFileSystemConditionConfigAdapterTest.java" result="PRESENT"/>
+        <file path="src\test\java\io\aklivity\zilla\runtime\binding\http\filesystem\internal\config\HttpFileSystemWithConfigAdapterTest.java" result="PRESENT"/>
+        <file path="src\test\java\io\aklivity\zilla\runtime\binding\http\filesystem\internal\stream\HttpFileSystemProxyIT.java" result="PRESENT"/>
+    </files>
+</licensePluginReport>

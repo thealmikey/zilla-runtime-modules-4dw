@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<licensePluginReport goal="CHECK" timestamp="1756478566575">
+    <module artifactId="model-avro" groupId="io.aklivity.zilla" version="develop-SNAPSHOT"/>
+    <files>
+        <file path="src\main\java\io\aklivity\zilla\runtime\model\avro\config\AvroModelConfig.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\model\avro\config\AvroModelConfigBuilder.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\model\avro\internal\AvroField.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\model\avro\internal\AvroModel.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\model\avro\internal\AvroModelContext.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\model\avro\internal\AvroModelEventContext.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\model\avro\internal\AvroModelEventFormatter.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\model\avro\internal\AvroModelEventFormatterFactory.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\model\avro\internal\AvroModelFactorySpi.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\model\avro\internal\AvroModelHandler.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\model\avro\internal\AvroReadConverterHandler.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\model\avro\internal\AvroWriteConverterHandler.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\model\avro\internal\config\AvroModelConfigAdapter.java" result="PRESENT"/>
+        <file path="src\main\java\org\apache\avro\io\CanonicalJsonDecoder.java" result="PRESENT"/>
+        <file path="src\main\java\org\apache\avro\io\CanonicalJsonEncoder.java" result="PRESENT"/>
+        <file path="src\main\java\org\apache\avro\io\JsonDecoder.java" result="PRESENT"/>
+        <file path="src\main\java\org\apache\avro\io\JsonEncoder.java" result="PRESENT"/>
+        <file path="src\main\moditect\module-info.java" result="PRESENT"/>
+        <file path="src\main\zilla\internal.idl" result="PRESENT"/>
+        <file path="src\test\java\io\aklivity\zilla\runtime\model\avro\internal\AvroModelFactorySpiTest.java" result="PRESENT"/>
+        <file path="src\test\java\io\aklivity\zilla\runtime\model\avro\internal\AvroModelTest.java" result="PRESENT"/>
+        <file path="src\test\java\io\aklivity\zilla\runtime\model\avro\internal\EventIT.java" result="PRESENT"/>
+        <file path="src\test\java\io\aklivity\zilla\runtime\model\avro\internal\config\AvroModelConfigAdapterTest.java" result="PRESENT"/>
+    </files>
+</licensePluginReport>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<licensePluginReport goal="CHECK" timestamp="1756478810433">
+    <module artifactId="resolver-env" groupId="io.aklivity.zilla" version="develop-SNAPSHOT"/>
+    <files>
+        <file path="src\main\java\io\aklivity\zilla\runtime\resolver\env\internal\EnvironmentResolverFactorySpi.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\resolver\env\internal\EnvironmentResolverSpi.java" result="PRESENT"/>
+        <file path="src\main\moditect\module-info.java" result="PRESENT"/>
+    </files>
+</licensePluginReport>

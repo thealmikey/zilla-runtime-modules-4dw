@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<licensePluginReport goal="CHECK" timestamp="1756478771175">
+    <module artifactId="exporter-stdout" groupId="io.aklivity.zilla" version="develop-SNAPSHOT"/>
+    <files>
+        <file path="src\main\java\io\aklivity\zilla\runtime\exporter\stdout\internal\StdoutConfiguration.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\exporter\stdout\internal\StdoutExporter.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\exporter\stdout\internal\StdoutExporterContext.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\exporter\stdout\internal\StdoutExporterFactorySpi.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\exporter\stdout\internal\StdoutExporterHandler.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\exporter\stdout\internal\config\StdoutExporterConfig.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\exporter\stdout\internal\config\StdoutOptionsConfig.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\exporter\stdout\internal\config\StdoutOptionsConfigAdapter.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\exporter\stdout\internal\stream\StdoutEventsStream.java" result="PRESENT"/>
+        <file path="src\main\moditect\module-info.java" result="PRESENT"/>
+        <file path="src\test\java\io\aklivity\zilla\runtime\exporter\stdout\internal\StdoutExporterConfigurationTest.java" result="PRESENT"/>
+        <file path="src\test\java\io\aklivity\zilla\runtime\exporter\stdout\internal\StdoutExporterFactoryTest.java" result="PRESENT"/>
+        <file path="src\test\java\io\aklivity\zilla\runtime\exporter\stdout\internal\config\StdoutOptionsConfigAdapterTest.java" result="PRESENT"/>
+        <file path="src\test\java\io\aklivity\zilla\runtime\exporter\stdout\internal\events\EventIT.java" result="PRESENT"/>
+        <file path="src\test\java\io\aklivity\zilla\runtime\exporter\stdout\internal\events\StdoutOutputRule.java" result="PRESENT"/>
+        <file path="src\test\scripts\io\aklivity\zilla\runtime\exporter\stdout\streams\application\client.rpt" result="PRESENT"/>
+        <file path="src\test\scripts\io\aklivity\zilla\runtime\exporter\stdout\streams\application\server.rpt" result="PRESENT"/>
+        <file path="src\test\scripts\io\aklivity\zilla\runtime\exporter\stdout\streams\network\client.rpt" result="PRESENT"/>
+        <file path="src\test\scripts\io\aklivity\zilla\runtime\exporter\stdout\streams\network\server.rpt" result="PRESENT"/>
+    </files>
+</licensePluginReport>

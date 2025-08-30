@@ -1,0 +1,8 @@
+io\aklivity\zilla\runtime\binding\asyncapi\internal\AsyncapiConfigurationTest.class
+io\aklivity\zilla\runtime\binding\asyncapi\internal\config\AsyncapiOptionsConfigAdapterTest.class
+io\aklivity\zilla\runtime\binding\asyncapi\internal\config\AsyncapiWithConfigAdapterTest.class
+io\aklivity\zilla\runtime\binding\asyncapi\internal\stream\AsyncapiClientIT.class
+io\aklivity\zilla\runtime\binding\asyncapi\internal\stream\AsyncapiServerIT.class
+io\aklivity\zilla\runtime\binding\asyncapi\internal\view\AsyncapiViewTest.class
+io\aklivity\zilla\runtime\binding\asyncapi\internal\config\AsyncapiConditionConfigAdapterTest.class
+io\aklivity\zilla\runtime\binding\asyncapi\internal\stream\AsyncapiProxyIT.class

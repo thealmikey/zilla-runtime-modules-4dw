@@ -1,0 +1,4 @@
+io\aklivity\zilla\runtime\command\internal\ZillaMain.class
+io\aklivity\zilla\runtime\command\ZillaCommand.class
+io\aklivity\zilla\runtime\command\ZillaCommandSpi.class
+io\aklivity\zilla\runtime\command\internal\ZillaMain$Invoker.class

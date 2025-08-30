@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<licensePluginReport goal="CHECK" timestamp="1756478813196">
+    <module artifactId="vault-filesystem" groupId="io.aklivity.zilla" version="develop-SNAPSHOT"/>
+    <files>
+        <file path="src\main\java\io\aklivity\zilla\runtime\vault\filesystem\config\FileSystemOptionsConfig.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\vault\filesystem\config\FileSystemOptionsConfigBuilder.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\vault\filesystem\config\FileSystemStoreConfig.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\vault\filesystem\config\FileSystemStoreConfigBuilder.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\vault\filesystem\internal\FileSystemContext.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\vault\filesystem\internal\FileSystemVault.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\vault\filesystem\internal\FileSystemVaultFactorySpi.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\vault\filesystem\internal\FileSystemVaultHandler.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\vault\filesystem\internal\config\FileSystemOptionsConfigAdapter.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\vault\filesystem\internal\config\FileSystemStoreConfigAdapter.java" result="PRESENT"/>
+        <file path="src\main\moditect\module-info.java" result="PRESENT"/>
+        <file path="src\test\java\io\aklivity\zilla\runtime\vault\filesystem\internal\FileSystemVaultIT.java" result="PRESENT"/>
+        <file path="src\test\java\io\aklivity\zilla\runtime\vault\filesystem\internal\FileSystemVaultTest.java" result="PRESENT"/>
+        <file path="src\test\java\io\aklivity\zilla\runtime\vault\filesystem\internal\config\FileSystemOptionsConfigAdapterTest.java" result="PRESENT"/>
+    </files>
+</licensePluginReport>

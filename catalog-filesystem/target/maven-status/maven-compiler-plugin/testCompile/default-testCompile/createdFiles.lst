@@ -1,0 +1,4 @@
+io\aklivity\zilla\runtime\catalog\filesystem\internal\EventIT.class
+io\aklivity\zilla\runtime\catalog\filesystem\internal\FilesystemIT.class
+io\aklivity\zilla\runtime\catalog\filesystem\internal\config\FilesystemOptionsConfigAdapterTest.class
+io\aklivity\zilla\runtime\catalog\filesystem\internal\FilesystemCatalogFactoryTest.class

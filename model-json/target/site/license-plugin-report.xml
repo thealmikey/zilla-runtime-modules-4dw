@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<licensePluginReport goal="CHECK" timestamp="1756478558530">
+    <module artifactId="model-json" groupId="io.aklivity.zilla" version="develop-SNAPSHOT"/>
+    <files>
+        <file path="src\main\java\io\aklivity\zilla\runtime\model\json\config\JsonModelConfig.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\model\json\config\JsonModelConfigBuilder.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\model\json\internal\JsonModel.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\model\json\internal\JsonModelContext.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\model\json\internal\JsonModelEventContext.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\model\json\internal\JsonModelEventFormatter.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\model\json\internal\JsonModelEventFormatterFactory.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\model\json\internal\JsonModelFactorySpi.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\model\json\internal\JsonModelHandler.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\model\json\internal\JsonReadConverterHandler.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\model\json\internal\JsonValidatorHandler.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\model\json\internal\JsonWriteConverterHandler.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\model\json\internal\config\JsonModelConfigAdapter.java" result="PRESENT"/>
+        <file path="src\main\moditect\module-info.java" result="PRESENT"/>
+        <file path="src\test\java\io\aklivity\zilla\runtime\model\json\internal\EventIT.java" result="PRESENT"/>
+        <file path="src\test\java\io\aklivity\zilla\runtime\model\json\internal\JsonConverterTest.java" result="PRESENT"/>
+        <file path="src\test\java\io\aklivity\zilla\runtime\model\json\internal\JsonModelFactorySpiTest.java" result="PRESENT"/>
+        <file path="src\test\java\io\aklivity\zilla\runtime\model\json\internal\JsonValidatorTest.java" result="PRESENT"/>
+        <file path="src\test\java\io\aklivity\zilla\runtime\model\json\internal\config\JsonModelConfigAdapterTest.java" result="PRESENT"/>
+    </files>
+</licensePluginReport>

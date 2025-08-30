@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<licensePluginReport goal="CHECK" timestamp="1756478546742">
+    <module artifactId="catalog-karapace" groupId="io.aklivity.zilla" version="develop-SNAPSHOT"/>
+    <files>
+        <file path="src\main\java\io\aklivity\zilla\runtime\catalog\karapace\config\KarapaceOptionsConfig.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\catalog\karapace\config\KarapaceOptionsConfigBuilder.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\catalog\karapace\internal\KarapaceCatalogFactorySpi.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\catalog\karapace\internal\config\KarapaceOptionsConfigAdapter.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\catalog\karapace\internal\events\KarapaceEventFormatterFactory.java" result="PRESENT"/>
+        <file path="src\main\moditect\module-info.java" result="PRESENT"/>
+        <file path="src\main\zilla\internal.idl" result="PRESENT"/>
+        <file path="src\test\java\io\aklivity\zilla\runtime\catalog\karapace\internal\KarapaceCatalogFactoryTest.java" result="PRESENT"/>
+        <file path="src\test\java\io\aklivity\zilla\runtime\catalog\karapace\internal\KarapaceIT.java" result="PRESENT"/>
+        <file path="src\test\java\io\aklivity\zilla\runtime\catalog\karapace\internal\config\KarapaceOptionsConfigAdapterTest.java" result="PRESENT"/>
+    </files>
+</licensePluginReport>

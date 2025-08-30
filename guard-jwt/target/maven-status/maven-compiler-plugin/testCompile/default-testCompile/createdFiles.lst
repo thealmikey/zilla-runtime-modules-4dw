@@ -1,0 +1,7 @@
+io\aklivity\zilla\runtime\guard\jwt\internal\config\JwtOptionsConfigAdapterTest.class
+io\aklivity\zilla\runtime\guard\jwt\internal\JwtGuardHandlerTest.class
+io\aklivity\zilla\runtime\guard\jwt\internal\keys\JwtKeyConfigs.class
+io\aklivity\zilla\runtime\guard\jwt\internal\JwtGuardIT.class
+io\aklivity\zilla\runtime\guard\jwt\internal\JwtGuardTest.class
+io\aklivity\zilla\runtime\guard\jwt\internal\config\JwtKeySetConfigAdapterTest.class
+io\aklivity\zilla\runtime\guard\jwt\internal\EventIT.class

@@ -1,0 +1,10 @@
+io\aklivity\zilla\runtime\binding\grpc\internal\streams\client\ClientStreamRpcIT.class
+io\aklivity\zilla\runtime\binding\grpc\internal\config\GrpcOptionsConfigAdapterTest.class
+io\aklivity\zilla\runtime\binding\grpc\internal\streams\server\RejectedRpcIT.class
+io\aklivity\zilla\runtime\binding\grpc\internal\streams\server\ClientStreamRpcIT.class
+io\aklivity\zilla\runtime\binding\grpc\internal\streams\client\BidiStreamRpcIT.class
+io\aklivity\zilla\runtime\binding\grpc\internal\streams\server\UnaryRpcIT.class
+io\aklivity\zilla\runtime\binding\grpc\internal\streams\client\ServerStreamRpcIT.class
+io\aklivity\zilla\runtime\binding\grpc\internal\streams\server\ServerStreamRpcIT.class
+io\aklivity\zilla\runtime\binding\grpc\internal\streams\server\BidiStreamRpcIT.class
+io\aklivity\zilla\runtime\binding\grpc\internal\streams\client\UnaryRpcIT.class

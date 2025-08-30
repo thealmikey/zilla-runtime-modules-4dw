@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<licensePluginReport goal="CHECK" timestamp="1756478803489">
+    <module artifactId="metrics-stream" groupId="io.aklivity.zilla" version="develop-SNAPSHOT"/>
+    <files>
+        <file path="src\main\java\io\aklivity\zilla\runtime\metrics\stream\internal\StreamActiveMetricContext.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\metrics\stream\internal\StreamActiveReceivedMetric.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\metrics\stream\internal\StreamActiveSentMetric.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\metrics\stream\internal\StreamClosesMetricContext.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\metrics\stream\internal\StreamClosesReceivedMetric.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\metrics\stream\internal\StreamClosesSentMetric.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\metrics\stream\internal\StreamDataMetricContext.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\metrics\stream\internal\StreamDataReceivedMetric.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\metrics\stream\internal\StreamDataSentMetric.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\metrics\stream\internal\StreamErrorsMetricContext.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\metrics\stream\internal\StreamErrorsReceivedMetric.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\metrics\stream\internal\StreamErrorsSentMetric.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\metrics\stream\internal\StreamMetricGroup.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\metrics\stream\internal\StreamMetricGroupFactorySpi.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\metrics\stream\internal\StreamOpensMetricContext.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\metrics\stream\internal\StreamOpensReceivedMetric.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\metrics\stream\internal\StreamOpensSentMetric.java" result="PRESENT"/>
+        <file path="src\main\moditect\module-info.java" result="PRESENT"/>
+        <file path="src\test\java\io\aklivity\zilla\runtime\metrics\stream\internal\StreamMetricGroupFactoryTest.java" result="PRESENT"/>
+        <file path="src\test\java\io\aklivity\zilla\runtime\metrics\stream\internal\StreamMetricGroupTest.java" result="PRESENT"/>
+    </files>
+</licensePluginReport>

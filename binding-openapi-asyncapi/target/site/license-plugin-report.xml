@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<licensePluginReport goal="CHECK" timestamp="1756478704995">
+    <module artifactId="binding-openapi-asyncapi" groupId="io.aklivity.zilla" version="develop-SNAPSHOT"/>
+    <files>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\openapi\asyncapi\config\OpenapiAsyncapiOptionsConfig.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\openapi\asyncapi\config\OpenapiAsyncapiSpecConfig.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\openapi\asyncapi\internal\OpenapiAsyncapiBinding.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\openapi\asyncapi\internal\OpenapiAsyncapiBindingContext.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\openapi\asyncapi\internal\OpenapiAsyncapiBindingFactorySpi.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\openapi\asyncapi\internal\OpenapiAsyncapiConfiguration.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\openapi\asyncapi\internal\config\OpenapiAsyncapiBindingConfig.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\openapi\asyncapi\internal\config\OpenapiAsyncapiCompositeConditionConfig.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\openapi\asyncapi\internal\config\OpenapiAsyncapiCompositeConfig.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\openapi\asyncapi\internal\config\OpenapiAsyncapiCompositeRouteConfig.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\openapi\asyncapi\internal\config\OpenapiAsyncapiCompositeWithConfig.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\openapi\asyncapi\internal\config\OpenapiAsyncapiConditionConfig.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\openapi\asyncapi\internal\config\OpenapiAsyncapiConditionConfigAdapter.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\openapi\asyncapi\internal\config\OpenapiAsyncapiOptionsConfigAdapter.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\openapi\asyncapi\internal\config\OpenapiAsyncapiRouteConfig.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\openapi\asyncapi\internal\config\OpenapiAsyncapiWithConfig.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\openapi\asyncapi\internal\config\OpenapiAsyncapiWithConfigAdapter.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\openapi\asyncapi\internal\config\composite\OpenapiAsyncapiCompositeGenerator.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\openapi\asyncapi\internal\config\composite\OpenapiAsyncapiCompositeId.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\openapi\asyncapi\internal\config\composite\OpenapiAsyncapiProxyGenerator.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\openapi\asyncapi\internal\streams\OpenapiAsyncapiProxyFactory.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\openapi\asyncapi\internal\streams\OpenapiAsyncapiState.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\openapi\asyncapi\internal\streams\OpenapiAsyncapiStreamFactory.java" result="PRESENT"/>
+        <file path="src\main\moditect\module-info.java" result="PRESENT"/>
+        <file path="src\test\java\io\aklivity\zilla\runtime\binding\openapi\asyncapi\internal\config\OpenapiAsyncapiConditionConfigAdapterTest.java" result="PRESENT"/>
+        <file path="src\test\java\io\aklivity\zilla\runtime\binding\openapi\asyncapi\internal\config\OpenapiAsyncapiOptionsConfigAdapterTest.java" result="PRESENT"/>
+        <file path="src\test\java\io\aklivity\zilla\runtime\binding\openapi\asyncapi\internal\config\OpenapiAsyncapiWithConfigAdapterTest.java" result="PRESENT"/>
+        <file path="src\test\java\io\aklivity\zilla\runtime\binding\openapi\asyncapi\internal\streams\OpenapiAsyncapiIT.java" result="PRESENT"/>
+    </files>
+</licensePluginReport>

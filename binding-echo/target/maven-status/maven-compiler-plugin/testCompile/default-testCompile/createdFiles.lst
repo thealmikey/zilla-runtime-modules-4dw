@@ -1,0 +1,10 @@
+io\aklivity\zilla\runtime\binding\echo\internal\streams\ServerIT.class
+io\aklivity\zilla\runtime\binding\echo\internal\bench\EchoWorker.class
+io\aklivity\zilla\runtime\binding\echo\internal\bench\jmh_generated\EchoHandshakeBM_jmhType_B2.class
+META-INF\BenchmarkList
+io\aklivity\zilla\runtime\binding\echo\internal\bench\jmh_generated\EchoHandshakeBM_jmhType.class
+io\aklivity\zilla\runtime\binding\echo\internal\bench\jmh_generated\EchoHandshakeBM_handshake_jmhTest.class
+META-INF\CompilerHints
+io\aklivity\zilla\runtime\binding\echo\internal\bench\jmh_generated\EchoHandshakeBM_jmhType_B1.class
+io\aklivity\zilla\runtime\binding\echo\internal\bench\EchoHandshakeBM.class
+io\aklivity\zilla\runtime\binding\echo\internal\bench\jmh_generated\EchoHandshakeBM_jmhType_B3.class

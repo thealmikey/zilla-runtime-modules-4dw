@@ -1,0 +1,39 @@
+{
+    "name": "default",
+    "vaults":
+    {
+        "secure":
+        {
+            "type" : "test"
+        }
+    },
+    "guards":
+    {
+        "authorized":
+        {
+            "type": "test"
+        }
+    },
+    "catalogs":
+    {
+        "managed":
+        {
+            "type": "test"
+        }
+    },
+    "bindings":
+    {
+        "test0":
+        {
+            "type" : "test",
+            "kind": "server",
+            "routes":
+            [
+                {
+                    "exit": "test1"
+                }
+            ],
+            "exit": "test2"
+        }
+    }
+}

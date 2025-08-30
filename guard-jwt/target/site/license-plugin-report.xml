@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<licensePluginReport goal="CHECK" timestamp="1756478779634">
+    <module artifactId="guard-jwt" groupId="io.aklivity.zilla" version="develop-SNAPSHOT"/>
+    <files>
+        <file path="src\main\java\io\aklivity\zilla\runtime\guard\jwt\config\JwtKeyConfig.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\guard\jwt\config\JwtKeyConfigBuilder.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\guard\jwt\config\JwtKeySetConfig.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\guard\jwt\config\JwtOptionsConfig.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\guard\jwt\config\JwtOptionsConfigBuilder.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\guard\jwt\internal\JwtEventContext.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\guard\jwt\internal\JwtEventFormatter.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\guard\jwt\internal\JwtEventFormatterFactory.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\guard\jwt\internal\JwtGuard.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\guard\jwt\internal\JwtGuardContext.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\guard\jwt\internal\JwtGuardFactorySpi.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\guard\jwt\internal\JwtGuardHandler.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\guard\jwt\internal\config\JwtKeyConfigAdapter.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\guard\jwt\internal\config\JwtKeySetConfigAdapter.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\guard\jwt\internal\config\JwtOptionsConfigAdapter.java" result="PRESENT"/>
+        <file path="src\main\moditect\module-info.java" result="PRESENT"/>
+        <file path="src\test\java\io\aklivity\zilla\runtime\guard\jwt\internal\EventIT.java" result="PRESENT"/>
+        <file path="src\test\java\io\aklivity\zilla\runtime\guard\jwt\internal\JwtGuardHandlerTest.java" result="PRESENT"/>
+        <file path="src\test\java\io\aklivity\zilla\runtime\guard\jwt\internal\JwtGuardIT.java" result="PRESENT"/>
+        <file path="src\test\java\io\aklivity\zilla\runtime\guard\jwt\internal\JwtGuardTest.java" result="PRESENT"/>
+        <file path="src\test\java\io\aklivity\zilla\runtime\guard\jwt\internal\config\JwtKeySetConfigAdapterTest.java" result="PRESENT"/>
+        <file path="src\test\java\io\aklivity\zilla\runtime\guard\jwt\internal\config\JwtOptionsConfigAdapterTest.java" result="PRESENT"/>
+        <file path="src\test\java\io\aklivity\zilla\runtime\guard\jwt\internal\keys\JwtKeyConfigs.java" result="PRESENT"/>
+    </files>
+</licensePluginReport>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<licensePluginReport goal="CHECK" timestamp="1756478739394">
+    <module artifactId="catalog-filesystem" groupId="io.aklivity.zilla" version="develop-SNAPSHOT"/>
+    <files>
+        <file path="src\main\java\io\aklivity\zilla\runtime\catalog\filesystem\internal\FilesystemCatalog.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\catalog\filesystem\internal\FilesystemCatalogContext.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\catalog\filesystem\internal\FilesystemCatalogFactorySpi.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\catalog\filesystem\internal\FilesystemCatalogHandler.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\catalog\filesystem\internal\FilesystemEventContext.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\catalog\filesystem\internal\FilesystemEventFormatter.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\catalog\filesystem\internal\FilesystemEventFormatterFactory.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\catalog\filesystem\internal\config\FilesystemOptionsConfig.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\catalog\filesystem\internal\config\FilesystemOptionsConfigAdapter.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\catalog\filesystem\internal\config\FilesystemOptionsConfigBuilder.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\catalog\filesystem\internal\config\FilesystemSchemaConfig.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\catalog\filesystem\internal\config\FilesystemSchemaConfigBuilder.java" result="PRESENT"/>
+        <file path="src\main\moditect\module-info.java" result="PRESENT"/>
+        <file path="src\test\java\io\aklivity\zilla\runtime\catalog\filesystem\internal\EventIT.java" result="PRESENT"/>
+        <file path="src\test\java\io\aklivity\zilla\runtime\catalog\filesystem\internal\FilesystemCatalogFactoryTest.java" result="PRESENT"/>
+        <file path="src\test\java\io\aklivity\zilla\runtime\catalog\filesystem\internal\FilesystemIT.java" result="PRESENT"/>
+        <file path="src\test\java\io\aklivity\zilla\runtime\catalog\filesystem\internal\config\FilesystemOptionsConfigAdapterTest.java" result="PRESENT"/>
+    </files>
+</licensePluginReport>

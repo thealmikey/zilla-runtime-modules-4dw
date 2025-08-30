@@ -1,0 +1,11 @@
+io\aklivity\zilla\runtime\vault\filesystem\config\FileSystemStoreConfig.class
+io\aklivity\zilla\runtime\vault\filesystem\internal\FileSystemVaultHandler.class
+io\aklivity\zilla\runtime\vault\filesystem\internal\FileSystemVault.class
+io\aklivity\zilla\runtime\vault\filesystem\config\FileSystemOptionsConfig.class
+io\aklivity\zilla\runtime\vault\filesystem\internal\config\FileSystemOptionsConfigAdapter.class
+io\aklivity\zilla\runtime\vault\filesystem\internal\FileSystemVaultHandler$FileSystemStoreInfo.class
+io\aklivity\zilla\runtime\vault\filesystem\config\FileSystemStoreConfigBuilder.class
+io\aklivity\zilla\runtime\vault\filesystem\config\FileSystemOptionsConfigBuilder.class
+io\aklivity\zilla\runtime\vault\filesystem\internal\FileSystemVaultFactorySpi.class
+io\aklivity\zilla\runtime\vault\filesystem\internal\config\FileSystemStoreConfigAdapter.class
+io\aklivity\zilla\runtime\vault\filesystem\internal\FileSystemContext.class

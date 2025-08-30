@@ -1,0 +1,5 @@
+io\aklivity\zilla\runtime\catalog\karapace\internal\events\KarapaceEventFormatterFactory.class
+io\aklivity\zilla\runtime\catalog\karapace\internal\KarapaceCatalogFactorySpi.class
+io\aklivity\zilla\runtime\catalog\karapace\internal\config\KarapaceOptionsConfigAdapter.class
+io\aklivity\zilla\runtime\catalog\karapace\config\KarapaceOptionsConfigBuilder.class
+io\aklivity\zilla\runtime\catalog\karapace\config\KarapaceOptionsConfig.class

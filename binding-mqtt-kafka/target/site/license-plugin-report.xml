@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<licensePluginReport goal="CHECK" timestamp="1756478446095">
+    <module artifactId="binding-mqtt-kafka" groupId="io.aklivity.zilla" version="develop-SNAPSHOT"/>
+    <files>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\mqtt\kafka\config\MqttKafkaConditionConfig.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\mqtt\kafka\config\MqttKafkaConditionConfigBuilder.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\mqtt\kafka\config\MqttKafkaConditionKind.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\mqtt\kafka\config\MqttKafkaOptionsConfig.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\mqtt\kafka\config\MqttKafkaOptionsConfigBuilder.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\mqtt\kafka\config\MqttKafkaPublishConfig.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\mqtt\kafka\config\MqttKafkaPublishConfigBuilder.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\mqtt\kafka\config\MqttKafkaRouteConfig.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\mqtt\kafka\config\MqttKafkaTopicsConfig.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\mqtt\kafka\config\MqttKafkaTopicsConfigBuilder.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\mqtt\kafka\config\MqttKafkaWithConfig.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\mqtt\kafka\config\MqttKafkaWithConfigBuilder.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\mqtt\kafka\internal\InstanceId.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\mqtt\kafka\internal\MqttKafkaBinding.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\mqtt\kafka\internal\MqttKafkaBindingContext.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\mqtt\kafka\internal\MqttKafkaBindingFactorySpi.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\mqtt\kafka\internal\MqttKafkaConfiguration.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\mqtt\kafka\internal\MqttKafkaEventContext.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\mqtt\kafka\internal\MqttKafkaEventFormatter.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\mqtt\kafka\internal\MqttKafkaEventFormatterFactory.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\mqtt\kafka\internal\config\MqttKafkaBindingConfig.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\mqtt\kafka\internal\config\MqttKafkaConditionConfigAdapter.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\mqtt\kafka\internal\config\MqttKafkaConditionMatcher.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\mqtt\kafka\internal\config\MqttKafkaHeaderHelper.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\mqtt\kafka\internal\config\MqttKafkaOptionsConfigAdapter.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\mqtt\kafka\internal\config\MqttKafkaWithConfigAdapter.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\mqtt\kafka\internal\config\MqttKafkaWithResolver.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\mqtt\kafka\internal\stream\MqttKafkaProxyFactory.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\mqtt\kafka\internal\stream\MqttKafkaPublishFactory.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\mqtt\kafka\internal\stream\MqttKafkaPublishMetadata.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\mqtt\kafka\internal\stream\MqttKafkaSessionFactory.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\mqtt\kafka\internal\stream\MqttKafkaState.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\mqtt\kafka\internal\stream\MqttKafkaStreamFactory.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\mqtt\kafka\internal\stream\MqttKafkaSubscribeFactory.java" result="PRESENT"/>
+        <file path="src\main\moditect\module-info.java" result="PRESENT"/>
+        <file path="src\main\zilla\internal.idl" result="PRESENT"/>
+        <file path="src\test\java\io\aklivity\zilla\runtime\binding\mqtt\kafka\internal\MqttKafkaConfigurationTest.java" result="PRESENT"/>
+        <file path="src\test\java\io\aklivity\zilla\runtime\binding\mqtt\kafka\internal\config\MqttKafkaConditionConfigAdapterTest.java" result="PRESENT"/>
+        <file path="src\test\java\io\aklivity\zilla\runtime\binding\mqtt\kafka\internal\config\MqttKafkaConditionMatcherTest.java" result="PRESENT"/>
+        <file path="src\test\java\io\aklivity\zilla\runtime\binding\mqtt\kafka\internal\config\MqttKafkaOptionsConfigAdapterTest.java" result="PRESENT"/>
+        <file path="src\test\java\io\aklivity\zilla\runtime\binding\mqtt\kafka\internal\config\MqttKafkaWithConfigAdapterTest.java" result="PRESENT"/>
+        <file path="src\test\java\io\aklivity\zilla\runtime\binding\mqtt\kafka\internal\stream\MqttKafkaPublishProxyIT.java" result="PRESENT"/>
+        <file path="src\test\java\io\aklivity\zilla\runtime\binding\mqtt\kafka\internal\stream\MqttKafkaSessionProxyIT.java" result="PRESENT"/>
+        <file path="src\test\java\io\aklivity\zilla\runtime\binding\mqtt\kafka\internal\stream\MqttKafkaSubscribeProxyIT.java" result="PRESENT"/>
+    </files>
+</licensePluginReport>

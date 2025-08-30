@@ -1,0 +1,9 @@
+io\aklivity\zilla\runtime\filesystem\http\internal\HttpFileSystemProvider.class
+io\aklivity\zilla\runtime\filesystem\http\internal\HttpWatchService.class
+io\aklivity\zilla\runtime\filesystem\http\internal\HttpFileSystem.class
+io\aklivity\zilla\runtime\filesystem\http\internal\HttpsFileSystemProvider.class
+io\aklivity\zilla\runtime\filesystem\http\internal\HttpWatchService$HttpWatchKey$HttpWatchEvent.class
+io\aklivity\zilla\runtime\filesystem\http\internal\HttpPath.class
+io\aklivity\zilla\runtime\filesystem\http\internal\HttpWatchService$HttpWatchKey.class
+io\aklivity\zilla\runtime\filesystem\http\internal\HttpFileSystemConfiguration.class
+io\aklivity\zilla\runtime\filesystem\http\internal\ReadOnlyByteArrayChannel.class

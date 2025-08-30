@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<licensePluginReport goal="CHECK" timestamp="1756478645604">
+    <module artifactId="binding-grpc" groupId="io.aklivity.zilla" version="develop-SNAPSHOT"/>
+    <files>
+        <file path="src\main\antlr4\io\aklivity\zilla\runtime\binding\grpc\internal\parser\Protobuf3.g4" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\grpc\config\GrpcConditionConfig.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\grpc\config\GrpcMetadataValueConfig.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\grpc\config\GrpcMethodConfig.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\grpc\config\GrpcOptionsConfig.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\grpc\config\GrpcProtobufConfig.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\grpc\config\GrpcServiceConfig.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\grpc\internal\GrpcBinding.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\grpc\internal\GrpcBindingContext.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\grpc\internal\GrpcBindingFactorySpi.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\grpc\internal\GrpcConfiguration.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\grpc\internal\config\GrpcBindingConfig.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\grpc\internal\config\GrpcConditionConfigAdapter.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\grpc\internal\config\GrpcConditionMatcher.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\grpc\internal\config\GrpcMethodResult.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\grpc\internal\config\GrpcOptionsConfigAdapter.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\grpc\internal\config\GrpcProtobufParser.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\grpc\internal\config\GrpcRouteConfig.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\grpc\internal\config\GrpcServiceDefinitionListener.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\grpc\internal\stream\GrpcClientFactory.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\grpc\internal\stream\GrpcServerFactory.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\grpc\internal\stream\GrpcState.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\grpc\internal\stream\GrpcStreamFactory.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\grpc\internal\stream\HttpGrpcResponseHeaderHelper.java" result="PRESENT"/>
+        <file path="src\main\moditect\module-info.java" result="PRESENT"/>
+        <file path="src\main\zilla\protocol.idl" result="PRESENT"/>
+        <file path="src\test\java\io\aklivity\zilla\runtime\binding\grpc\internal\config\GrpcOptionsConfigAdapterTest.java" result="PRESENT"/>
+        <file path="src\test\java\io\aklivity\zilla\runtime\binding\grpc\internal\streams\client\BidiStreamRpcIT.java" result="PRESENT"/>
+        <file path="src\test\java\io\aklivity\zilla\runtime\binding\grpc\internal\streams\client\ClientStreamRpcIT.java" result="PRESENT"/>
+        <file path="src\test\java\io\aklivity\zilla\runtime\binding\grpc\internal\streams\client\ServerStreamRpcIT.java" result="PRESENT"/>
+        <file path="src\test\java\io\aklivity\zilla\runtime\binding\grpc\internal\streams\client\UnaryRpcIT.java" result="PRESENT"/>
+        <file path="src\test\java\io\aklivity\zilla\runtime\binding\grpc\internal\streams\server\BidiStreamRpcIT.java" result="PRESENT"/>
+        <file path="src\test\java\io\aklivity\zilla\runtime\binding\grpc\internal\streams\server\ClientStreamRpcIT.java" result="PRESENT"/>
+        <file path="src\test\java\io\aklivity\zilla\runtime\binding\grpc\internal\streams\server\RejectedRpcIT.java" result="PRESENT"/>
+        <file path="src\test\java\io\aklivity\zilla\runtime\binding\grpc\internal\streams\server\ServerStreamRpcIT.java" result="PRESENT"/>
+        <file path="src\test\java\io\aklivity\zilla\runtime\binding\grpc\internal\streams\server\UnaryRpcIT.java" result="PRESENT"/>
+    </files>
+</licensePluginReport>

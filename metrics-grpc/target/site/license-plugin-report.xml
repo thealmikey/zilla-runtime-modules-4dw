@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<licensePluginReport goal="CHECK" timestamp="1756478787358">
+    <module artifactId="metrics-grpc" groupId="io.aklivity.zilla" version="develop-SNAPSHOT"/>
+    <files>
+        <file path="src\main\java\io\aklivity\zilla\runtime\metrics\grpc\internal\GrpcActiveRequestsMetric.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\metrics\grpc\internal\GrpcActiveRequestsMetricContext.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\metrics\grpc\internal\GrpcCountPerRpcContext.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\metrics\grpc\internal\GrpcDurationMetric.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\metrics\grpc\internal\GrpcDurationMetricContext.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\metrics\grpc\internal\GrpcMetricConsumer.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\metrics\grpc\internal\GrpcMetricGroup.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\metrics\grpc\internal\GrpcMetricGroupFactorySpi.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\metrics\grpc\internal\GrpcRequestSizeMetric.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\metrics\grpc\internal\GrpcRequestsPerRpcMetric.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\metrics\grpc\internal\GrpcResponseSizeMetric.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\metrics\grpc\internal\GrpcResponsesPerRpcMetric.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\metrics\grpc\internal\GrpcSizeMetricContext.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\metrics\grpc\internal\GrpcUtils.java" result="PRESENT"/>
+        <file path="src\main\moditect\module-info.java" result="PRESENT"/>
+        <file path="src\test\java\io\aklivity\zilla\runtime\metrics\grpc\internal\GrpcMetricGroupFactoryTest.java" result="PRESENT"/>
+        <file path="src\test\java\io\aklivity\zilla\runtime\metrics\grpc\internal\GrpcMetricGroupTest.java" result="PRESENT"/>
+    </files>
+</licensePluginReport>

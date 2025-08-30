@@ -1,0 +1,14 @@
+dontinline,*.*_all_jmhStub
+dontinline,*.*_avgt_jmhStub
+dontinline,*.*_sample_jmhStub
+dontinline,*.*_ss_jmhStub
+dontinline,*.*_thrpt_jmhStub
+inline,io/aklivity/zilla/runtime/engine/internal/concurrent/bench/BufferBM.batched
+inline,io/aklivity/zilla/runtime/engine/internal/concurrent/bench/BufferBM.destroy
+inline,io/aklivity/zilla/runtime/engine/internal/concurrent/bench/BufferBM.init
+inline,io/aklivity/zilla/runtime/engine/internal/concurrent/bench/BufferBM.reader
+inline,io/aklivity/zilla/runtime/engine/internal/concurrent/bench/BufferBM.reset
+inline,io/aklivity/zilla/runtime/engine/internal/concurrent/bench/BufferBM.single
+inline,io/aklivity/zilla/runtime/engine/internal/concurrent/bench/BufferBM.writer
+inline,io/aklivity/zilla/runtime/engine/internal/concurrent/bench/TimestampBM.millis
+inline,io/aklivity/zilla/runtime/engine/internal/concurrent/bench/TimestampBM.nanos

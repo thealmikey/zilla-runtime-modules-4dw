@@ -1,0 +1,4 @@
+io\aklivity\zilla\runtime\binding\openapi\asyncapi\internal\config\OpenapiAsyncapiConditionConfigAdapterTest.class
+io\aklivity\zilla\runtime\binding\openapi\asyncapi\internal\config\OpenapiAsyncapiOptionsConfigAdapterTest.class
+io\aklivity\zilla\runtime\binding\openapi\asyncapi\internal\config\OpenapiAsyncapiWithConfigAdapterTest.class
+io\aklivity\zilla\runtime\binding\openapi\asyncapi\internal\streams\OpenapiAsyncapiIT.class

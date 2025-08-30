@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<licensePluginReport goal="CHECK" timestamp="1756549927862">
+    <module artifactId="command" groupId="io.aklivity.zilla" version="develop-SNAPSHOT"/>
+    <files>
+        <file path="src\main\java\io\aklivity\zilla\runtime\command\ZillaCommand.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\command\ZillaCommandSpi.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\command\internal\ZillaMain.java" result="PRESENT"/>
+        <file path="src\main\moditect\module-info.java" result="PRESENT"/>
+        <file path="src\test\java\io\aklivity\zilla\runtime\command\internal\ZillaMainTest.java" result="PRESENT"/>
+        <file path="src\test\java\io\aklivity\zilla\runtime\command\internal\ZillaTestCommand.java" result="PRESENT"/>
+        <file path="src\test\java\io\aklivity\zilla\runtime\command\internal\ZillaTestCommandSpi.java" result="PRESENT"/>
+    </files>
+</licensePluginReport>

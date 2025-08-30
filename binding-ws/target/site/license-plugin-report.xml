@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<licensePluginReport goal="CHECK" timestamp="1756478730607">
+    <module artifactId="binding-ws" groupId="io.aklivity.zilla" version="develop-SNAPSHOT"/>
+    <files>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\ws\config\WsConditionConfig.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\ws\config\WsOptionsConfig.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\ws\internal\WsBinding.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\ws\internal\WsBindingContext.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\ws\internal\WsBindingFactorySpi.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\ws\internal\WsConfiguration.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\ws\internal\config\WsBindingConfig.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\ws\internal\config\WsConditionConfigAdapter.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\ws\internal\config\WsConditionMatcher.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\ws\internal\config\WsOptionsConfigAdapter.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\ws\internal\config\WsRouteConfig.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\ws\internal\stream\WsClientFactory.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\ws\internal\stream\WsServerFactory.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\ws\internal\stream\WsState.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\ws\internal\stream\WsStreamFactory.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\ws\internal\types\codec\WsHeaderFW.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\ws\internal\util\WsMaskUtil.java" result="PRESENT"/>
+        <file path="src\main\moditect\module-info.java" result="PRESENT"/>
+        <file path="src\test\java\io\aklivity\zilla\runtime\binding\ws\internal\config\WsConditionConfigAdapterTest.java" result="PRESENT"/>
+        <file path="src\test\java\io\aklivity\zilla\runtime\binding\ws\internal\config\WsOptionsConfigAdapterTest.java" result="PRESENT"/>
+        <file path="src\test\java\io\aklivity\zilla\runtime\binding\ws\internal\streams\client\AdvisoryIT.java" result="PRESENT"/>
+        <file path="src\test\java\io\aklivity\zilla\runtime\binding\ws\internal\streams\client\BaseFramingIT.java" result="PRESENT"/>
+        <file path="src\test\java\io\aklivity\zilla\runtime\binding\ws\internal\streams\client\ControlIT.java" result="PRESENT"/>
+        <file path="src\test\java\io\aklivity\zilla\runtime\binding\ws\internal\streams\client\FlowControlIT.java" result="PRESENT"/>
+        <file path="src\test\java\io\aklivity\zilla\runtime\binding\ws\internal\streams\client\OpeningHandshakeIT.java" result="PRESENT"/>
+        <file path="src\test\java\io\aklivity\zilla\runtime\binding\ws\internal\streams\server\AdvisoryIT.java" result="PRESENT"/>
+        <file path="src\test\java\io\aklivity\zilla\runtime\binding\ws\internal\streams\server\BaseFramingIT.java" result="PRESENT"/>
+        <file path="src\test\java\io\aklivity\zilla\runtime\binding\ws\internal\streams\server\ClosingHandshakeIT.java" result="PRESENT"/>
+        <file path="src\test\java\io\aklivity\zilla\runtime\binding\ws\internal\streams\server\ControlIT.java" result="PRESENT"/>
+        <file path="src\test\java\io\aklivity\zilla\runtime\binding\ws\internal\streams\server\FlowControlIT.java" result="PRESENT"/>
+        <file path="src\test\java\io\aklivity\zilla\runtime\binding\ws\internal\streams\server\FragmentationIT.java" result="PRESENT"/>
+        <file path="src\test\java\io\aklivity\zilla\runtime\binding\ws\internal\streams\server\OpeningHandshakeIT.java" result="PRESENT"/>
+    </files>
+</licensePluginReport>

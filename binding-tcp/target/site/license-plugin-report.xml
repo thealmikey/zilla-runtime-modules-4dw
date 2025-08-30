@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<licensePluginReport goal="CHECK" timestamp="1756478493032">
+    <module artifactId="binding-tcp" groupId="io.aklivity.zilla" version="develop-SNAPSHOT"/>
+    <files>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\tcp\config\TcpConditionConfig.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\tcp\config\TcpConditionConfigBuilder.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\tcp\config\TcpOptionsConfig.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\tcp\config\TcpOptionsConfigBuilder.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\tcp\internal\TcpBinding.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\tcp\internal\TcpBindingContext.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\tcp\internal\TcpBindingFactorySpi.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\tcp\internal\TcpCapacityTracker.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\tcp\internal\TcpConfiguration.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\tcp\internal\TcpEventContext.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\tcp\internal\TcpEventFormatter.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\tcp\internal\TcpEventFormatterFactory.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\tcp\internal\config\TcpBindingConfig.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\tcp\internal\config\TcpConditionConfigAdapter.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\tcp\internal\config\TcpConditionMatcher.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\tcp\internal\config\TcpOptionsConfigAdapter.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\tcp\internal\config\TcpRouteConfig.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\tcp\internal\config\TcpServerBindingConfig.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\tcp\internal\stream\TcpClientFactory.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\tcp\internal\stream\TcpClientRouter.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\tcp\internal\stream\TcpServerFactory.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\tcp\internal\stream\TcpServerRouter.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\tcp\internal\stream\TcpState.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\tcp\internal\stream\TcpStreamFactory.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\tcp\internal\util\Cidr.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\tcp\internal\util\IpUtil.java" result="PRESENT"/>
+        <file path="src\main\moditect\module-info.java" result="PRESENT"/>
+        <file path="src\test\java\io\aklivity\zilla\runtime\binding\tcp\internal\SocketChannelHelper.java" result="PRESENT"/>
+        <file path="src\test\java\io\aklivity\zilla\runtime\binding\tcp\internal\bench\TcpServerBM.java" result="PRESENT"/>
+        <file path="src\test\java\io\aklivity\zilla\runtime\binding\tcp\internal\config\TcpConditionConfigAdapterTest.java" result="PRESENT"/>
+        <file path="src\test\java\io\aklivity\zilla\runtime\binding\tcp\internal\config\TcpOptionsConfigAdapterTest.java" result="PRESENT"/>
+        <file path="src\test\java\io\aklivity\zilla\runtime\binding\tcp\internal\streams\ClientIOExceptionFromReadIT.java" result="PRESENT"/>
+        <file path="src\test\java\io\aklivity\zilla\runtime\binding\tcp\internal\streams\ClientIOExceptionFromWriteIT.java" result="PRESENT"/>
+        <file path="src\test\java\io\aklivity\zilla\runtime\binding\tcp\internal\streams\ClientIT.java" result="PRESENT"/>
+        <file path="src\test\java\io\aklivity\zilla\runtime\binding\tcp\internal\streams\ClientLimitsIT.java" result="PRESENT"/>
+        <file path="src\test\java\io\aklivity\zilla\runtime\binding\tcp\internal\streams\ClientPartialWriteIT.java" result="PRESENT"/>
+        <file path="src\test\java\io\aklivity\zilla\runtime\binding\tcp\internal\streams\ClientPartialWriteLimitsIT.java" result="PRESENT"/>
+        <file path="src\test\java\io\aklivity\zilla\runtime\binding\tcp\internal\streams\ClientResetAndAbortIT.java" result="PRESENT"/>
+        <file path="src\test\java\io\aklivity\zilla\runtime\binding\tcp\internal\streams\ClientRoutingIT.java" result="PRESENT"/>
+        <file path="src\test\java\io\aklivity\zilla\runtime\binding\tcp\internal\streams\EventIT.java" result="PRESENT"/>
+        <file path="src\test\java\io\aklivity\zilla\runtime\binding\tcp\internal\streams\ServerIOExceptionFromReadIT.java" result="PRESENT"/>
+        <file path="src\test\java\io\aklivity\zilla\runtime\binding\tcp\internal\streams\ServerIOExceptionFromWriteIT.java" result="PRESENT"/>
+        <file path="src\test\java\io\aklivity\zilla\runtime\binding\tcp\internal\streams\ServerIT.java" result="PRESENT"/>
+        <file path="src\test\java\io\aklivity\zilla\runtime\binding\tcp\internal\streams\ServerLimitsIT.java" result="PRESENT"/>
+        <file path="src\test\java\io\aklivity\zilla\runtime\binding\tcp\internal\streams\ServerPartialWriteIT.java" result="PRESENT"/>
+        <file path="src\test\java\io\aklivity\zilla\runtime\binding\tcp\internal\streams\ServerPartialWriteLimitsIT.java" result="PRESENT"/>
+        <file path="src\test\java\io\aklivity\zilla\runtime\binding\tcp\internal\streams\ServerResetAndAbortIT.java" result="PRESENT"/>
+        <file path="src\test\java\io\aklivity\zilla\runtime\binding\tcp\internal\streams\ServerRoutingIT.java" result="PRESENT"/>
+        <file path="src\test\java\io\aklivity\zilla\runtime\binding\tcp\internal\util\CidrTest.java" result="PRESENT"/>
+        <file path="src\test\java\io\aklivity\zilla\runtime\binding\tcp\internal\util\IpUtilTest.java" result="PRESENT"/>
+    </files>
+</licensePluginReport>

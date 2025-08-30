@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<licensePluginReport goal="CHECK" timestamp="1756478763584">
+    <module artifactId="exporter-prometheus" groupId="io.aklivity.zilla" version="develop-SNAPSHOT"/>
+    <files>
+        <file path="src\main\java\io\aklivity\zilla\runtime\exporter\prometheus\internal\PrometheusExporter.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\exporter\prometheus\internal\PrometheusExporterContext.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\exporter\prometheus\internal\PrometheusExporterFactorySpi.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\exporter\prometheus\internal\PrometheusExporterHandler.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\exporter\prometheus\internal\config\PrometheusEndpointAdapter.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\exporter\prometheus\internal\config\PrometheusEndpointConfig.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\exporter\prometheus\internal\config\PrometheusExporterConfig.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\exporter\prometheus\internal\config\PrometheusOptionsConfig.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\exporter\prometheus\internal\config\PrometheusOptionsConfigAdapter.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\exporter\prometheus\internal\printer\PrometheusMetricDescriptor.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\exporter\prometheus\internal\printer\PrometheusMetricsPrinter.java" result="PRESENT"/>
+        <file path="src\main\moditect\module-info.java" result="PRESENT"/>
+        <file path="src\test\java\io\aklivity\zilla\runtime\exporter\prometheus\internal\PrometheusExporterFactoryTest.java" result="PRESENT"/>
+        <file path="src\test\java\io\aklivity\zilla\runtime\exporter\prometheus\internal\PrometheusExporterHandlerTest.java" result="PRESENT"/>
+        <file path="src\test\java\io\aklivity\zilla\runtime\exporter\prometheus\internal\config\PrometheusOptionsConfigAdapterTest.java" result="PRESENT"/>
+        <file path="src\test\java\io\aklivity\zilla\runtime\exporter\prometheus\internal\printer\PrometheusMetricDescriptorTest.java" result="PRESENT"/>
+        <file path="src\test\java\io\aklivity\zilla\runtime\exporter\prometheus\internal\printer\PrometheusMetricsPrinterTest.java" result="PRESENT"/>
+    </files>
+</licensePluginReport>

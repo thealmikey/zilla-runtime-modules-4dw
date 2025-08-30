@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<licensePluginReport goal="CHECK" timestamp="1756478528237">
+    <module artifactId="catalog-apicurio" groupId="io.aklivity.zilla" version="develop-SNAPSHOT"/>
+    <files>
+        <file path="src\main\java\io\aklivity\zilla\runtime\catalog\apicurio\config\ApicurioOptionsConfig.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\catalog\apicurio\config\ApicurioOptionsConfigBuilder.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\catalog\apicurio\internal\ApicurioCache.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\catalog\apicurio\internal\ApicurioCatalog.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\catalog\apicurio\internal\ApicurioCatalogContext.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\catalog\apicurio\internal\ApicurioCatalogFactorySpi.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\catalog\apicurio\internal\ApicurioCatalogHandler.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\catalog\apicurio\internal\ApicurioEventContext.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\catalog\apicurio\internal\ApicurioEventFormatter.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\catalog\apicurio\internal\ApicurioEventFormatterFactory.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\catalog\apicurio\internal\CachedArtifact.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\catalog\apicurio\internal\CachedArtifactId.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\catalog\apicurio\internal\config\ApicurioOptionsConfigAdapter.java" result="PRESENT"/>
+        <file path="src\main\moditect\module-info.java" result="PRESENT"/>
+        <file path="src\main\zilla\internal.idl" result="PRESENT"/>
+        <file path="src\test\java\io\aklivity\zilla\runtime\catalog\apicurio\internal\ApicurioCatalogFactoryTest.java" result="PRESENT"/>
+        <file path="src\test\java\io\aklivity\zilla\runtime\catalog\apicurio\internal\ApicurioCatalogHandlerTest.java" result="PRESENT"/>
+        <file path="src\test\java\io\aklivity\zilla\runtime\catalog\apicurio\internal\ApicurioCatalogIT.java" result="PRESENT"/>
+        <file path="src\test\java\io\aklivity\zilla\runtime\catalog\apicurio\internal\config\ApicurioOptionsConfigAdapterTest.java" result="PRESENT"/>
+    </files>
+</licensePluginReport>

@@ -1,0 +1,4 @@
+io\aklivity\zilla\runtime\binding\kafka\grpc\internal\config\KafkaGrpcWithConfigAdapterTest.class
+io\aklivity\zilla\runtime\binding\kafka\grpc\internal\config\KafkaGrpcConditionConfigAdapterTest.class
+io\aklivity\zilla\runtime\binding\kafka\grpc\internal\config\KafkaGrpcOptionsConfigAdapterTest.class
+io\aklivity\zilla\runtime\binding\kafka\grpc\internal\stream\KafkaGrpcRemoteServerIT.class

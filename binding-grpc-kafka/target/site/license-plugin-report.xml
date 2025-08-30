@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<licensePluginReport goal="CHECK" timestamp="1756478657830">
+    <module artifactId="binding-grpc-kafka" groupId="io.aklivity.zilla" version="develop-SNAPSHOT"/>
+    <files>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\grpc\kafka\config\GrpcKafkaConditionConfig.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\grpc\kafka\config\GrpcKafkaCorrelationConfig.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\grpc\kafka\config\GrpcKafkaIdempotencyConfig.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\grpc\kafka\config\GrpcKafkaMetadataValueConfig.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\grpc\kafka\config\GrpcKafkaOptionsConfig.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\grpc\kafka\config\GrpcKafkaReliabilityConfig.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\grpc\kafka\internal\GrpcKafkaBinding.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\grpc\kafka\internal\GrpcKafkaBindingContext.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\grpc\kafka\internal\GrpcKafkaBindingFactorySpi.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\grpc\kafka\internal\GrpcKafkaConfiguration.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\grpc\kafka\internal\config\GrpcKafkaBindingConfig.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\grpc\kafka\internal\config\GrpcKafkaCapability.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\grpc\kafka\internal\config\GrpcKafkaConditionConfigAdapter.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\grpc\kafka\internal\config\GrpcKafkaConditionMatcher.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\grpc\kafka\internal\config\GrpcKafkaOptionsConfigAdapter.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\grpc\kafka\internal\config\GrpcKafkaRouteConfig.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\grpc\kafka\internal\config\GrpcKafkaWithConfig.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\grpc\kafka\internal\config\GrpcKafkaWithConfigAdapter.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\grpc\kafka\internal\config\GrpcKafkaWithFetchConfig.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\grpc\kafka\internal\config\GrpcKafkaWithFetchConfigAdapter.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\grpc\kafka\internal\config\GrpcKafkaWithFetchFilterConfig.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\grpc\kafka\internal\config\GrpcKafkaWithFetchFilterHeaderConfig.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\grpc\kafka\internal\config\GrpcKafkaWithFetchFilterHeaderResult.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\grpc\kafka\internal\config\GrpcKafkaWithFetchFilterResult.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\grpc\kafka\internal\config\GrpcKafkaWithFetchResult.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\grpc\kafka\internal\config\GrpcKafkaWithProduceConfig.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\grpc\kafka\internal\config\GrpcKafkaWithProduceConfigAdapter.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\grpc\kafka\internal\config\GrpcKafkaWithProduceHash.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\grpc\kafka\internal\config\GrpcKafkaWithProduceOverrideConfig.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\grpc\kafka\internal\config\GrpcKafkaWithProduceOverrideResult.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\grpc\kafka\internal\config\GrpcKafkaWithProduceResult.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\grpc\kafka\internal\config\GrpcKafkaWithResolver.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\grpc\kafka\internal\stream\GrpcKafkaIdHelper.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\grpc\kafka\internal\stream\GrpcKafkaProxyFactory.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\grpc\kafka\internal\stream\GrpcKafkaState.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\grpc\kafka\internal\stream\GrpcKafkaStreamFactory.java" result="PRESENT"/>
+        <file path="src\main\moditect\module-info.java" result="PRESENT"/>
+        <file path="src\test\java\io\aklivity\zilla\runtime\blinding\grpc\kafka\internal\config\GrpcKafkaConditionConfigAdapterTest.java" result="PRESENT"/>
+        <file path="src\test\java\io\aklivity\zilla\runtime\blinding\grpc\kafka\internal\config\GrpcKafkaOptionsConfigAdapterTest.java" result="PRESENT"/>
+        <file path="src\test\java\io\aklivity\zilla\runtime\blinding\grpc\kafka\internal\config\GrpcKafkaWithConfigAdapterTest.java" result="PRESENT"/>
+        <file path="src\test\java\io\aklivity\zilla\runtime\blinding\grpc\kafka\internal\stream\GrpcKafkaFetchProxyIT.java" result="PRESENT"/>
+        <file path="src\test\java\io\aklivity\zilla\runtime\blinding\grpc\kafka\internal\stream\GrpcKafkaProduceProxyIT.java" result="PRESENT"/>
+    </files>
+</licensePluginReport>

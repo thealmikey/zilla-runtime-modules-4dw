@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<licensePluginReport goal="CHECK" timestamp="1756477977004">
+    <module artifactId="filesystem-http" groupId="io.aklivity.zilla" version="develop-SNAPSHOT"/>
+    <files>
+        <file path="src\main\java\io\aklivity\zilla\runtime\filesystem\http\internal\HttpFileSystem.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\filesystem\http\internal\HttpFileSystemConfiguration.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\filesystem\http\internal\HttpFileSystemProvider.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\filesystem\http\internal\HttpPath.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\filesystem\http\internal\HttpWatchService.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\filesystem\http\internal\HttpsFileSystemProvider.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\filesystem\http\internal\ReadOnlyByteArrayChannel.java" result="PRESENT"/>
+        <file path="src\main\moditect\module-info.java" result="PRESENT"/>
+        <file path="src\test\java\io\aklivity\zilla\runtime\filesystem\http\HttpFileSystemIT.java" result="PRESENT"/>
+        <file path="src\test\java\io\aklivity\zilla\runtime\filesystem\http\HttpFileSystemTest.java" result="PRESENT"/>
+    </files>
+</licensePluginReport>

@@ -1,0 +1,3 @@
+io\aklivity\zilla\runtime\binding\filesystem\internal\config\FileSystemOptionsConfigAdapterTest.class
+io\aklivity\zilla\runtime\binding\filesystem\internal\stream\FileSystemStateTest.class
+io\aklivity\zilla\runtime\binding\filesystem\internal\stream\FileSystemServerIT.class

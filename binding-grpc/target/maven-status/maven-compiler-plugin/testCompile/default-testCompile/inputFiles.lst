@@ -1,0 +1,10 @@
+C:\Users\USER\IdeaProjects\2zilla\runtime\binding-grpc\src\test\java\io\aklivity\zilla\runtime\binding\grpc\internal\config\GrpcOptionsConfigAdapterTest.java
+C:\Users\USER\IdeaProjects\2zilla\runtime\binding-grpc\src\test\java\io\aklivity\zilla\runtime\binding\grpc\internal\streams\client\BidiStreamRpcIT.java
+C:\Users\USER\IdeaProjects\2zilla\runtime\binding-grpc\src\test\java\io\aklivity\zilla\runtime\binding\grpc\internal\streams\client\ClientStreamRpcIT.java
+C:\Users\USER\IdeaProjects\2zilla\runtime\binding-grpc\src\test\java\io\aklivity\zilla\runtime\binding\grpc\internal\streams\client\ServerStreamRpcIT.java
+C:\Users\USER\IdeaProjects\2zilla\runtime\binding-grpc\src\test\java\io\aklivity\zilla\runtime\binding\grpc\internal\streams\client\UnaryRpcIT.java
+C:\Users\USER\IdeaProjects\2zilla\runtime\binding-grpc\src\test\java\io\aklivity\zilla\runtime\binding\grpc\internal\streams\server\BidiStreamRpcIT.java
+C:\Users\USER\IdeaProjects\2zilla\runtime\binding-grpc\src\test\java\io\aklivity\zilla\runtime\binding\grpc\internal\streams\server\ClientStreamRpcIT.java
+C:\Users\USER\IdeaProjects\2zilla\runtime\binding-grpc\src\test\java\io\aklivity\zilla\runtime\binding\grpc\internal\streams\server\RejectedRpcIT.java
+C:\Users\USER\IdeaProjects\2zilla\runtime\binding-grpc\src\test\java\io\aklivity\zilla\runtime\binding\grpc\internal\streams\server\ServerStreamRpcIT.java
+C:\Users\USER\IdeaProjects\2zilla\runtime\binding-grpc\src\test\java\io\aklivity\zilla\runtime\binding\grpc\internal\streams\server\UnaryRpcIT.java

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<licensePluginReport goal="CHECK" timestamp="1756478538563">
+    <module artifactId="catalog-schema-registry" groupId="io.aklivity.zilla" version="develop-SNAPSHOT"/>
+    <files>
+        <file path="src\main\java\io\aklivity\zilla\runtime\catalog\schema\registry\AbstractSchemaRegistryCatalogFactorySpi.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\catalog\schema\registry\AbstractSchemaRegistryEventFormatterFactory.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\catalog\schema\registry\AbstractSchemaRegistryOptionsConfigAdapter.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\catalog\schema\registry\config\AbstractSchemaRegistryOptionsConfig.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\catalog\schema\registry\config\AbstractSchemaRegistryOptionsConfigBuilder.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\catalog\schema\registry\config\SchemaRegistryOptionsConfig.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\catalog\schema\registry\config\SchemaRegistryOptionsConfigBuilder.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\catalog\schema\registry\internal\SchemaRegistryCatalog.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\catalog\schema\registry\internal\SchemaRegistryCatalogContext.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\catalog\schema\registry\internal\SchemaRegistryCatalogFactorySpi.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\catalog\schema\registry\internal\config\SchemaRegistryCatalogConfig.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\catalog\schema\registry\internal\config\SchemaRegistryOptionsConfigAdapter.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\catalog\schema\registry\internal\events\SchemaRegistryEventContext.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\catalog\schema\registry\internal\events\SchemaRegistryEventFormatter.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\catalog\schema\registry\internal\events\SchemaRegistryEventFormatterFactory.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\catalog\schema\registry\internal\handler\CachedSchema.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\catalog\schema\registry\internal\handler\CachedSchemaId.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\catalog\schema\registry\internal\handler\SchemaRegistryCache.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\catalog\schema\registry\internal\handler\SchemaRegistryCatalogHandler.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\catalog\schema\registry\internal\serializer\RegisterSchemaRequest.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\catalog\schema\registry\internal\serializer\UnregisterSchemaRequest.java" result="PRESENT"/>
+        <file path="src\main\moditect\module-info.java" result="PRESENT"/>
+        <file path="src\main\zilla\internal.idl" result="PRESENT"/>
+        <file path="src\test\java\io\aklivity\zilla\runtime\catalog\schema\registry\internal\SchemaRegistryCatalogFactoryTest.java" result="PRESENT"/>
+        <file path="src\test\java\io\aklivity\zilla\runtime\catalog\schema\registry\internal\SchemaRegistryCatalogHandlerTest.java" result="PRESENT"/>
+        <file path="src\test\java\io\aklivity\zilla\runtime\catalog\schema\registry\internal\SchemaRegistryIT.java" result="PRESENT"/>
+        <file path="src\test\java\io\aklivity\zilla\runtime\catalog\schema\registry\internal\config\SchemaRegistryOptionsConfigAdapterTest.java" result="PRESENT"/>
+        <file path="src\test\java\io\aklivity\zilla\runtime\catalog\schema\registry\internal\serializer\RegisterSchemaRequestTest.java" result="PRESENT"/>
+    </files>
+</licensePluginReport>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<licensePluginReport goal="CHECK" timestamp="1756478535979">
+    <module artifactId="catalog-inline" groupId="io.aklivity.zilla" version="develop-SNAPSHOT"/>
+    <files>
+        <file path="src\main\java\io\aklivity\zilla\runtime\catalog\inline\config\InlineOptionsConfig.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\catalog\inline\config\InlineOptionsConfigAdapter.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\catalog\inline\config\InlineOptionsConfigBuilder.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\catalog\inline\config\InlineSchemaConfig.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\catalog\inline\config\InlineSchemaConfigBuilder.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\catalog\inline\internal\InlineCatalog.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\catalog\inline\internal\InlineCatalogContext.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\catalog\inline\internal\InlineCatalogFactorySpi.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\catalog\inline\internal\InlineCatalogHandler.java" result="PRESENT"/>
+        <file path="src\main\moditect\module-info.java" result="PRESENT"/>
+        <file path="src\test\java\io\aklivity\zilla\runtime\catalog\inline\InlineCatalogFactoryTest.java" result="PRESENT"/>
+        <file path="src\test\java\io\aklivity\zilla\runtime\catalog\inline\config\InlineOptionsConfigAdapterTest.java" result="PRESENT"/>
+        <file path="src\test\java\io\aklivity\zilla\runtime\catalog\inline\internal\InlineIT.java" result="PRESENT"/>
+    </files>
+</licensePluginReport>

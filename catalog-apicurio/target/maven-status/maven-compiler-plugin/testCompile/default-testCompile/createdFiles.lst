@@ -1,0 +1,4 @@
+io\aklivity\zilla\runtime\catalog\apicurio\internal\ApicurioCatalogFactoryTest.class
+io\aklivity\zilla\runtime\catalog\apicurio\internal\config\ApicurioOptionsConfigAdapterTest.class
+io\aklivity\zilla\runtime\catalog\apicurio\internal\ApicurioCatalogHandlerTest.class
+io\aklivity\zilla\runtime\catalog\apicurio\internal\ApicurioCatalogIT.class

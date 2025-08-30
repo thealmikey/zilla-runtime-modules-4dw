@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<licensePluginReport goal="CHECK" timestamp="1756478476856">
+    <module artifactId="binding-sse-kafka" groupId="io.aklivity.zilla" version="develop-SNAPSHOT"/>
+    <files>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\sse\kafka\config\SseKafkaConditionConfig.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\sse\kafka\config\SseKafkaConditionConfigBuilder.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\sse\kafka\config\SseKafkaWithConfig.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\sse\kafka\config\SseKafkaWithConfigBuilder.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\sse\kafka\config\SseKafkaWithFilterConfig.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\sse\kafka\config\SseKafkaWithFilterConfigBuilder.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\sse\kafka\config\SseKafkaWithFilterHeaderConfig.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\sse\kafka\config\SseKafkaWithFilterHeaderConfigBuilder.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\sse\kafka\internal\SseKafkaBinding.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\sse\kafka\internal\SseKafkaBindingContext.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\sse\kafka\internal\SseKafkaBindingFactorySpi.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\sse\kafka\internal\SseKafkaConfiguration.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\sse\kafka\internal\config\SseKafkaBindingConfig.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\sse\kafka\internal\config\SseKafkaConditionConfigAdapter.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\sse\kafka\internal\config\SseKafkaConditionMatcher.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\sse\kafka\internal\config\SseKafkaRouteConfig.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\sse\kafka\internal\config\SseKafkaWithConfigAdapter.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\sse\kafka\internal\config\SseKafkaWithFilterHeaderResult.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\sse\kafka\internal\config\SseKafkaWithFilterResult.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\sse\kafka\internal\config\SseKafkaWithResolver.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\sse\kafka\internal\config\SseKafkaWithResult.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\sse\kafka\internal\stream\SseKafkaIdHelper.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\sse\kafka\internal\stream\SseKafkaProxyFactory.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\sse\kafka\internal\stream\SseKafkaState.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\sse\kafka\internal\stream\SseKafkaStreamFactory.java" result="PRESENT"/>
+        <file path="src\main\moditect\module-info.java" result="PRESENT"/>
+        <file path="src\main\zilla\internal.idl" result="PRESENT"/>
+        <file path="src\test\java\io\aklivity\zilla\runtime\binding\sse\kafka\internal\SseKafkaConfigurationTest.java" result="PRESENT"/>
+        <file path="src\test\java\io\aklivity\zilla\runtime\binding\sse\kafka\internal\config\SseKafkaConditionConfigAdapterTest.java" result="PRESENT"/>
+        <file path="src\test\java\io\aklivity\zilla\runtime\binding\sse\kafka\internal\config\SseKafkaWithConfigAdapterTest.java" result="PRESENT"/>
+        <file path="src\test\java\io\aklivity\zilla\runtime\binding\sse\kafka\internal\stream\SseKafkaIdHelperTest.java" result="PRESENT"/>
+        <file path="src\test\java\io\aklivity\zilla\runtime\binding\sse\kafka\internal\stream\SseKafkaProxyIT.java" result="PRESENT"/>
+    </files>
+</licensePluginReport>

@@ -1,0 +1,5 @@
+io\aklivity\zilla\runtime\blinding\grpc\kafka\internal\config\GrpcKafkaOptionsConfigAdapterTest.class
+io\aklivity\zilla\runtime\blinding\grpc\kafka\internal\config\GrpcKafkaWithConfigAdapterTest.class
+io\aklivity\zilla\runtime\blinding\grpc\kafka\internal\stream\GrpcKafkaFetchProxyIT.class
+io\aklivity\zilla\runtime\blinding\grpc\kafka\internal\config\GrpcKafkaConditionConfigAdapterTest.class
+io\aklivity\zilla\runtime\blinding\grpc\kafka\internal\stream\GrpcKafkaProduceProxyIT.class

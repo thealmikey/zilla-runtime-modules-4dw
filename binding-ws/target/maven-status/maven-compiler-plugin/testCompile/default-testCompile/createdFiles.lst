@@ -1,0 +1,14 @@
+io\aklivity\zilla\runtime\binding\ws\internal\config\WsConditionConfigAdapterTest.class
+io\aklivity\zilla\runtime\binding\ws\internal\streams\server\ControlIT.class
+io\aklivity\zilla\runtime\binding\ws\internal\streams\client\BaseFramingIT.class
+io\aklivity\zilla\runtime\binding\ws\internal\streams\client\ControlIT.class
+io\aklivity\zilla\runtime\binding\ws\internal\streams\server\ClosingHandshakeIT.class
+io\aklivity\zilla\runtime\binding\ws\internal\streams\server\OpeningHandshakeIT.class
+io\aklivity\zilla\runtime\binding\ws\internal\config\WsOptionsConfigAdapterTest.class
+io\aklivity\zilla\runtime\binding\ws\internal\streams\server\BaseFramingIT.class
+io\aklivity\zilla\runtime\binding\ws\internal\streams\server\FlowControlIT.class
+io\aklivity\zilla\runtime\binding\ws\internal\streams\client\AdvisoryIT.class
+io\aklivity\zilla\runtime\binding\ws\internal\streams\client\OpeningHandshakeIT.class
+io\aklivity\zilla\runtime\binding\ws\internal\streams\server\FragmentationIT.class
+io\aklivity\zilla\runtime\binding\ws\internal\streams\server\AdvisoryIT.class
+io\aklivity\zilla\runtime\binding\ws\internal\streams\client\FlowControlIT.class

@@ -1,0 +1,6 @@
+io\aklivity\zilla\runtime\exporter\stdout\internal\events\StdoutOutputRule$1.class
+io\aklivity\zilla\runtime\exporter\stdout\internal\StdoutExporterConfigurationTest.class
+io\aklivity\zilla\runtime\exporter\stdout\internal\StdoutExporterFactoryTest.class
+io\aklivity\zilla\runtime\exporter\stdout\internal\events\EventIT.class
+io\aklivity\zilla\runtime\exporter\stdout\internal\config\StdoutOptionsConfigAdapterTest.class
+io\aklivity\zilla\runtime\exporter\stdout\internal\events\StdoutOutputRule.class

@@ -1,0 +1,4 @@
+io\aklivity\zilla\runtime\binding\http\kafka\internal\config\HttpKafkaConditionConfigAdapterTest.class
+io\aklivity\zilla\runtime\binding\http\kafka\internal\stream\HttpKafkaProxyIT.class
+io\aklivity\zilla\runtime\binding\http\kafka\internal\config\HttpKafkaWithConfigAdapterTest.class
+io\aklivity\zilla\runtime\binding\http\kafka\internal\config\HttpKafkaOptionsConfigAdapterTest.class

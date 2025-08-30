@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<licensePluginReport goal="CHECK" timestamp="1756478748342">
+    <module artifactId="command-metrics" groupId="io.aklivity.zilla" version="develop-SNAPSHOT"/>
+    <files>
+        <file path="src\main\java\io\aklivity\zilla\runtime\command\metrics\internal\ZillaMetricsCommandSpi.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\command\metrics\internal\airline\ZillaMetricsCommand.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\command\metrics\internal\printer\MetricsPrinter.java" result="PRESENT"/>
+        <file path="src\main\moditect\module-info.java" result="PRESENT"/>
+        <file path="src\test\java\io\aklivity\zilla\runtime\command\metrics\internal\printer\MetricsPrinterTest.java" result="PRESENT"/>
+    </files>
+</licensePluginReport>

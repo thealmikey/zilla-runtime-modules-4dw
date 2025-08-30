@@ -1,0 +1,5 @@
+io\aklivity\zilla\runtime\binding\openapi\internal\view\OpenapiViewTest.class
+io\aklivity\zilla\runtime\binding\openapi\internal\OpenapiConfigurationTest.class
+io\aklivity\zilla\runtime\binding\openapi\internal\config\OpenapiOptionsConfigAdapterTest.class
+io\aklivity\zilla\runtime\binding\openapi\internal\streams\OpenapiClientIT.class
+io\aklivity\zilla\runtime\binding\openapi\internal\streams\OpenapiServerIT.class

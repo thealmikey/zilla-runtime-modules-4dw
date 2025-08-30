@@ -1,0 +1,8 @@
+io\aklivity\zilla\runtime\binding\mqtt\kafka\internal\config\MqttKafkaConditionMatcherTest.class
+io\aklivity\zilla\runtime\binding\mqtt\kafka\internal\config\MqttKafkaConditionConfigAdapterTest.class
+io\aklivity\zilla\runtime\binding\mqtt\kafka\internal\MqttKafkaConfigurationTest.class
+io\aklivity\zilla\runtime\binding\mqtt\kafka\internal\stream\MqttKafkaSubscribeProxyIT.class
+io\aklivity\zilla\runtime\binding\mqtt\kafka\internal\config\MqttKafkaOptionsConfigAdapterTest.class
+io\aklivity\zilla\runtime\binding\mqtt\kafka\internal\stream\MqttKafkaSessionProxyIT.class
+io\aklivity\zilla\runtime\binding\mqtt\kafka\internal\stream\MqttKafkaPublishProxyIT.class
+io\aklivity\zilla\runtime\binding\mqtt\kafka\internal\config\MqttKafkaWithConfigAdapterTest.class

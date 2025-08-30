@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<licensePluginReport goal="CHECK" timestamp="1756478582152">
+    <module artifactId="model-protobuf" groupId="io.aklivity.zilla" version="develop-SNAPSHOT"/>
+    <files>
+        <file path="src\main\antlr4\io\aklivity\zilla\runtime\model\protobuf\internal\parser\Protobuf3.g4" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\model\protobuf\config\ProtobufModelConfig.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\model\protobuf\config\ProtobufModelConfigBuilder.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\model\protobuf\internal\DescriptorTree.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\model\protobuf\internal\ProtoListener.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\model\protobuf\internal\ProtobufField.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\model\protobuf\internal\ProtobufModel.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\model\protobuf\internal\ProtobufModelContext.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\model\protobuf\internal\ProtobufModelEventContext.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\model\protobuf\internal\ProtobufModelEventFormatter.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\model\protobuf\internal\ProtobufModelEventFormatterFactory.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\model\protobuf\internal\ProtobufModelFactorySpi.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\model\protobuf\internal\ProtobufModelHandler.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\model\protobuf\internal\ProtobufReadConverterHandler.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\model\protobuf\internal\ProtobufWriteConverterHandler.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\model\protobuf\internal\config\ProtobufModelConfigAdapter.java" result="PRESENT"/>
+        <file path="src\main\moditect\module-info.java" result="PRESENT"/>
+        <file path="src\test\java\io\aklivity\zilla\runtime\model\protobuf\internal\EventIT.java" result="PRESENT"/>
+        <file path="src\test\java\io\aklivity\zilla\runtime\model\protobuf\internal\ProtobufModelFactorySpiTest.java" result="PRESENT"/>
+        <file path="src\test\java\io\aklivity\zilla\runtime\model\protobuf\internal\ProtobufModelTest.java" result="PRESENT"/>
+        <file path="src\test\java\io\aklivity\zilla\runtime\model\protobuf\internal\config\ProtobufModelConfigAdapterTest.java" result="PRESENT"/>
+    </files>
+</licensePluginReport>

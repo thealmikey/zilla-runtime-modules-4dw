@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<licensePluginReport goal="CHECK" timestamp="1756478620941">
+    <module artifactId="binding-echo" groupId="io.aklivity.zilla" version="develop-SNAPSHOT"/>
+    <files>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\echo\internal\EchoBinding.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\echo\internal\EchoBindingContext.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\echo\internal\EchoBindingFactorySpi.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\echo\internal\EchoConfiguration.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\echo\internal\EchoRouter.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\binding\echo\internal\stream\EchoServerFactory.java" result="PRESENT"/>
+        <file path="src\main\moditect\module-info.java" result="PRESENT"/>
+        <file path="src\test\java\io\aklivity\zilla\runtime\binding\echo\internal\bench\EchoHandshakeBM.java" result="PRESENT"/>
+        <file path="src\test\java\io\aklivity\zilla\runtime\binding\echo\internal\bench\EchoWorker.java" result="PRESENT"/>
+        <file path="src\test\java\io\aklivity\zilla\runtime\binding\echo\internal\streams\ServerIT.java" result="PRESENT"/>
+    </files>
+</licensePluginReport>

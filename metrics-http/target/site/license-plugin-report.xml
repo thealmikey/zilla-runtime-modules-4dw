@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<licensePluginReport goal="CHECK" timestamp="1756478795449">
+    <module artifactId="metrics-http" groupId="io.aklivity.zilla" version="develop-SNAPSHOT"/>
+    <files>
+        <file path="src\main\java\io\aklivity\zilla\runtime\metrics\http\internal\HttpActiveRequestsMetric.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\metrics\http\internal\HttpActiveRequestsMetricContext.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\metrics\http\internal\HttpDurationMetric.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\metrics\http\internal\HttpDurationMetricContext.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\metrics\http\internal\HttpMetricConsumer.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\metrics\http\internal\HttpMetricGroup.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\metrics\http\internal\HttpMetricGroupFactorySpi.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\metrics\http\internal\HttpRequestSizeMetric.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\metrics\http\internal\HttpResponseSizeMetric.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\metrics\http\internal\HttpSizeMetricContext.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\metrics\http\internal\HttpUtils.java" result="PRESENT"/>
+        <file path="src\main\moditect\module-info.java" result="PRESENT"/>
+        <file path="src\test\java\io\aklivity\zilla\runtime\metrics\http\internal\HttpMetricGroupFactoryTest.java" result="PRESENT"/>
+        <file path="src\test\java\io\aklivity\zilla\runtime\metrics\http\internal\HttpMetricGroupTest.java" result="PRESENT"/>
+    </files>
+</licensePluginReport>

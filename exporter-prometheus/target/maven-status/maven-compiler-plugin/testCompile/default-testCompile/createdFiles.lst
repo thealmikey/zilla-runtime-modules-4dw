@@ -1,0 +1,5 @@
+io\aklivity\zilla\runtime\exporter\prometheus\internal\config\PrometheusOptionsConfigAdapterTest.class
+io\aklivity\zilla\runtime\exporter\prometheus\internal\printer\PrometheusMetricsPrinterTest.class
+io\aklivity\zilla\runtime\exporter\prometheus\internal\PrometheusExporterHandlerTest.class
+io\aklivity\zilla\runtime\exporter\prometheus\internal\PrometheusExporterFactoryTest.class
+io\aklivity\zilla\runtime\exporter\prometheus\internal\printer\PrometheusMetricDescriptorTest.class

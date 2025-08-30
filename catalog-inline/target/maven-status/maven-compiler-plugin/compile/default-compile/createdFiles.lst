@@ -1,0 +1,9 @@
+io\aklivity\zilla\runtime\catalog\inline\internal\InlineCatalog.class
+io\aklivity\zilla\runtime\catalog\inline\internal\InlineCatalogContext.class
+io\aklivity\zilla\runtime\catalog\inline\config\InlineSchemaConfigBuilder.class
+io\aklivity\zilla\runtime\catalog\inline\config\InlineSchemaConfig.class
+io\aklivity\zilla\runtime\catalog\inline\config\InlineOptionsConfig.class
+io\aklivity\zilla\runtime\catalog\inline\config\InlineOptionsConfigBuilder.class
+io\aklivity\zilla\runtime\catalog\inline\internal\InlineCatalogFactorySpi.class
+io\aklivity\zilla\runtime\catalog\inline\config\InlineOptionsConfigAdapter.class
+io\aklivity\zilla\runtime\catalog\inline\internal\InlineCatalogHandler.class

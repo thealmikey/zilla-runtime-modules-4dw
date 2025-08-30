@@ -1,0 +1,6 @@
+io\aklivity\zilla\runtime\exporter\otlp\internal\OtlpExporterFactoryTest.class
+io\aklivity\zilla\runtime\exporter\otlp\internal\config\OtlpExporterConfigTest.class
+io\aklivity\zilla\runtime\exporter\otlp\internal\config\OltpOptionsConfigAdapterTest.class
+io\aklivity\zilla\runtime\exporter\otlp\internal\EventIT.class
+io\aklivity\zilla\runtime\exporter\otlp\internal\config\SchemaTest.class
+io\aklivity\zilla\runtime\exporter\otlp\internal\MetricsIT.class

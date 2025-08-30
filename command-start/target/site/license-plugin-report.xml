@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<licensePluginReport goal="CHECK" timestamp="1756478750776">
+    <module artifactId="command-start" groupId="io.aklivity.zilla" version="develop-SNAPSHOT"/>
+    <files>
+        <file path="src\main\java\io\aklivity\zilla\runtime\command\start\internal\ZillaStartCommandSpi.java" result="PRESENT"/>
+        <file path="src\main\java\io\aklivity\zilla\runtime\command\start\internal\airline\ZillaStartCommand.java" result="PRESENT"/>
+        <file path="src\main\moditect\module-info.java" result="PRESENT"/>
+    </files>
+</licensePluginReport>
